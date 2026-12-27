@@ -224,7 +224,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "01.00"
+      "sch_revision": "01.01"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -668,7 +668,7 @@
         "uuid": "20e030e5-515f-4dd3-8113-7403126c789c"
       }
     ],
-    "used_designators": "",
+    "used_designators": "J3,J5-6",
     "variants": []
   },
   "sheets": [
